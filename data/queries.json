@@ -1,0 +1,73 @@
+{
+  "movie.subbed": [
+    "site:film2movie.cc \"{name}\" زیرنویس",
+    "site:film2media.cc \"{name}\" زیرنویس",
+    "site:zarfilm.com \"{name}\" زیرنویس",
+    "site:filmehd.com \"{name}\" زیرنویس",
+    "دانلود فیلم \"{name}\" با زیرنویس فارسی",
+    "دانلود \"{name}\" زیرنویس فارسی چسبیده",
+    "دانلود \"{name}\" زیرنویس فارسی لینک مستقیم",
+    "دانلود \"{name}\" زیرنویس فارسی 1080p",
+    "دانلود \"{name}\" زیرنویس فارسی 720p"
+  ],
+  "movie.dubbed": [
+    "site:film2movie.cc \"{name}\" دوبله",
+    "site:film2media.cc \"{name}\" دوبله",
+    "site:zarfilm.com \"{name}\" دوبله",
+    "دانلود فیلم \"{name}\" دوبله فارسی",
+    "دانلود \"{name}\" با دوبله فارسی",
+    "دانلود \"{name}\" دوبله فارسی لینک مستقیم",
+    "دانلود \"{name}\" دوبله فارسی 1080p"
+  ],
+  "movie.normal": [
+    "site:film2movie.cc \"{name}\"",
+    "site:film2media.cc \"{name}\"",
+    "site:zarfilm.com \"{name}\"",
+    "site:filmehd.com \"{name}\"",
+    "site:digimoviez.com \"{name}\"",
+    "site:hexdl.com \"{name}\"",
+    "دانلود فیلم \"{name}\"",
+    "دانلود \"{name}\" لینک مستقیم",
+    "دانلود \"{name}\" 1080p",
+    "دانلود \"{name}\" 720p"
+  ],
+  "movie.any": [
+    "site:film2movie.cc \"{name}\"",
+    "دانلود \"{name}\"",
+    "دانلود فیلم \"{name}\""
+  ],
+  "series.subbed": [
+    "site:film2movie.cc \"{name}\" فصل {season}",
+    "site:zarfilm.com \"{name}\" فصل {season}",
+    "دانلود سریال \"{name}\" فصل {season} قسمت {episode} زیرنویس فارسی",
+    "دانلود \"{name}\" فصل {season} قسمت {episode} با زیرنویس"
+  ],
+  "series.dubbed": [
+    "site:film2movie.cc \"{name}\" دوبله فصل {season}",
+    "دانلود سریال \"{name}\" فصل {season} قسمت {episode} دوبله فارسی"
+  ],
+  "series.normal": [
+    "site:film2movie.cc \"{name}\" فصل {season}",
+    "site:donyayeserial.com \"{name}\"",
+    "دانلود سریال \"{name}\" فصل {season} قسمت {episode}"
+  ],
+  "series.any": [
+    "site:film2movie.cc \"{name}\"",
+    "دانلود سریال \"{name}\""
+  ],
+  "series_season.subbed": [
+    "site:film2movie.cc \"{name}\" فصل {season} کامل",
+    "دانلود سریال \"{name}\" فصل {season} کامل زیرنویس فارسی"
+  ],
+  "series_season.dubbed": [
+    "دانلود سریال \"{name}\" فصل {season} کامل دوبله فارسی"
+  ],
+  "series_season.normal": [
+    "site:film2movie.cc \"{name}\" فصل {season}",
+    "دانلود سریال \"{name}\" فصل {season} کامل"
+  ],
+  "series_season.any": [
+    "site:film2movie.cc \"{name}\"",
+    "دانلود سریال \"{name}\""
+  ]
+}

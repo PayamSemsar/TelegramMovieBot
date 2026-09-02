@@ -1,0 +1,16 @@
+{
+  "bot_token": "7632396213:AAHFYvIfinTZhVke8KvgfwlHWY62XOmD0p4",
+  "admin_id": 5017016817,
+  "max_sites_to_search": 20,
+  "max_pages_per_query": 25,
+  "max_workers": 8,
+  "request_timeout": 30,
+  "ddg_retry_attempts": 2,
+  "search_cache_size": 50,
+  "results_per_page": 3,
+  "max_movie_name_length": 80,
+  "relevance_threshold": 60,
+  "advanced_search_multiplier": 3,
+  "sleep_between_queries_min": 0.8,
+  "sleep_between_queries_max": 1.5
+}

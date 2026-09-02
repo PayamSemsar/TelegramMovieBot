@@ -1,0 +1,42 @@
+{
+  "trusted": [
+    {"domain": "film2movie", "score": 30, "url": "film2movie.cc"},
+    {"domain": "film2media", "score": 30, "url": "film2media.cc"},
+    {"domain": "zarfilm", "score": 28, "url": "zarfilm.com"},
+    {"domain": "filmehd", "score": 28, "url": "filmehd.com"},
+    {"domain": "digimoviez", "score": 28, "url": "digimoviez.com"},
+    {"domain": "hexdl", "score": 28, "url": "hexdl.com"},
+    {"domain": "upfilm", "score": 25, "url": "upfilm.ir"},
+    {"domain": "dlrozaneh", "score": 25, "url": "dlrozaneh.ir"},
+    {"domain": "takmovie", "score": 25, "url": "takmovie.ir"},
+    {"domain": "gibfilm", "score": 25, "url": "gibfilm.com"},
+    {"domain": "dlfars", "score": 25, "url": "dlfars.pw"},
+    {"domain": "donyayeserial", "score": 25, "url": "donyayeserial.com"},
+    {"domain": "moojo", "score": 22, "url": "moojo.ir"},
+    {"domain": "emimovie", "score": 22, "url": "emimovie.com"}
+  ],
+  "noise_domains": [
+    "facebook.com",
+    "twitter.com",
+    "instagram.com",
+    "youtube.com",
+    "google.com",
+    "googleapis.com",
+    "gstatic.com",
+    "duckduckgo.com",
+    "bing.com",
+    "telegram.org",
+    "aparat.com",
+    "namasha.com",
+    "justwatch.com"
+  ],
+  "untrusted": [
+    "justwatch",
+    "chili",
+    "airtel",
+    "hotstar",
+    "tpb",
+    "torrent",
+    "piratebay"
+  ]
+}
